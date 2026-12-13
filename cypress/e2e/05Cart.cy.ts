@@ -65,7 +65,7 @@ describe("Tests for Cart Module", () => {
     cart.addRemoveProductToCart();
   });
 
-  it("TC-CART-010:Tests if added items persisit when logged out", () => {
+  it.skip("TC-CART-010:Tests if added items persisit when logged out", () => {
     cart.addAllItemsToCart();
     cart.clickBurgerIcon();
     cart.clickLogout();

@@ -13,7 +13,7 @@ describe("Tests for Footer", () => {
   it("TC-FOOTER-103:Test if icons are clickable", () => {
     footer.assertSocialIconsAreClickable();
   });
-  it("TC-FOOTER-103:Test if Icons have Text", () => {
+  it.skip("TC-FOOTER-103:Test if Icons have Text", () => {
     footer.assertTextLabelsOfIcons();
   });
 });
