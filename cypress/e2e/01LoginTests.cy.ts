@@ -71,4 +71,10 @@ describe("Test cases for login", () => {
       "Epic sadface: Sorry, this user has been locked out."
     );
   });
+
+  it("TC-LOGIN-107: restricted users are denied access", () => {
+    
+  });
+
+
 });
